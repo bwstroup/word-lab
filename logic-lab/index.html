@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Moved to Labs</title>
-<script>location.replace('/labs/'+location.pathname.replace(/^\/word-lab\/?/,'')+location.search+location.hash);</script>
+<script>var r=location.pathname.replace(/^\/word-lab\/?/,'');if(r===''||r==='index.html')r='word-lab/'+r;location.replace('/labs/'+r+location.search+location.hash);</script>
 <meta http-equiv="refresh" content="0; url=https://bwstroup.github.io/labs/logic-lab/">
 <style>body{font:18px/1.5 -apple-system,system-ui,sans-serif;margin:40px 16px;background:#faf6ee;color:#1d2433}a{color:#1f5fd6}</style>
 </head><body><p>These apps have moved. If nothing happens, <a href="https://bwstroup.github.io/labs/logic-lab/">open the new address</a>.</p></body></html>
